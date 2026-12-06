@@ -1,0 +1,46 @@
+[
+  {
+    "title": "1. Introduction",
+    "file": "chapters/ch-01.md"
+  },
+  {
+    "title": "2. Mathematical background",
+    "file": "chapters/ch-02.md"
+  },
+  {
+    "title": "3. Hardware modeling",
+    "file": "chapters/ch-03.md"
+  },
+  {
+    "title": "4. Architectural synthesis",
+    "file": "chapters/ch-04.md"
+  },
+  {
+    "title": "5. Scheduling algorithms",
+    "file": "chapters/ch-05.md"
+  },
+  {
+    "title": "6. Resource sharing and binding",
+    "file": "chapters/ch-06.md"
+  },
+  {
+    "title": "7. Two-level combinational logic optimization",
+    "file": "chapters/ch-07.md"
+  },
+  {
+    "title": "8. Multiple-level combinational logic optimization",
+    "file": "chapters/ch-08.md"
+  },
+  {
+    "title": "9. Sequential logic optimization",
+    "file": "chapters/ch-09.md"
+  },
+  {
+    "title": "10. Cell-library binding",
+    "file": "chapters/ch-10.md"
+  },
+  {
+    "title": "11. State of the art and future directions",
+    "file": "chapters/ch-11.md"
+  }
+]
